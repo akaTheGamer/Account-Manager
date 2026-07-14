@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Color x:Key="WindowColor">#11151D</Color>
+  <Color x:Key="SurfaceColor">#1A202B</Color>
+  <Color x:Key="SurfaceAltColor">#242C39</Color>
+  <Color x:Key="TextColor">#F2F4F7</Color>
+  <Color x:Key="MutedTextColor">#A8B1C0</Color>
+  <Color x:Key="BorderColor">#354052</Color>
+  <Color x:Key="AccentColor">#356AE6</Color>
+  <Color x:Key="AccentHoverColor">#2859C7</Color>
+  <Color x:Key="DangerColor">#F07178</Color>
+  <SolidColorBrush x:Key="WindowBrush" Color="{DynamicResource WindowColor}" />
+  <SolidColorBrush x:Key="SurfaceBrush" Color="{DynamicResource SurfaceColor}" />
+  <SolidColorBrush x:Key="SurfaceAltBrush" Color="{DynamicResource SurfaceAltColor}" />
+  <SolidColorBrush x:Key="TextBrush" Color="{DynamicResource TextColor}" />
+  <SolidColorBrush x:Key="MutedTextBrush" Color="{DynamicResource MutedTextColor}" />
+  <SolidColorBrush x:Key="BorderBrush" Color="{DynamicResource BorderColor}" />
+  <SolidColorBrush x:Key="AccentBrush" Color="{DynamicResource AccentColor}" />
+  <SolidColorBrush x:Key="AccentHoverBrush" Color="{DynamicResource AccentHoverColor}" />
+  <SolidColorBrush x:Key="DangerBrush" Color="{DynamicResource DangerColor}" />
+</ResourceDictionary>
